@@ -1,0 +1,17 @@
+[package]
+name = "tenq"
+version = "1.0.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "TenQ work function for TRAIDAG"
+
+[lib]
+name = "tenq"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tenq-rust"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
