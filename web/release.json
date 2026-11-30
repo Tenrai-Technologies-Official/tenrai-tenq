@@ -2,7 +2,7 @@
     "format":  1,
     "package":  "tenrai-tenq-wasm",
     "version":  "0.1.0",
-    "revision":  "e3785ae7a8b427cc76ed7b8fba7a92bb5e0d2ac225df69a9652dbf4cb4c5d5fa",
+    "revision":  "735b1a015897d8ecb5be709bfbd78c5a8b77d492690267ee17601d54532061c1",
     "api_version":  1,
     "protocol_profile":  "tenrai-mining-v1",
     "assets":  {
@@ -24,7 +24,7 @@
                                     },
                    "webgpu":  {
                                   "file":  "tenq-webgpu.js",
-                                  "sha256":  "9a3a340d4bf280a53b6804ff8d8c4002ebe8eab8fe1115ebfc593018f9a29e95"
+                                  "sha256":  "c04d3a07746e40c1ff253f53a7b9ecb950618e42c943f48b0a81b028d174fe3b"
                               },
                    "shader":  {
                                   "file":  "tenq-shader.js",

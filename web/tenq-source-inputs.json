@@ -130,7 +130,7 @@
     "crates/tenq-wasm/src/tests/work.rs": "2963614dd57ae6b6ec63d653483e11f91d566000153625d30dd1d1857539eeb7",
     "crates/tenq-wasm/src/work.rs": "46c55b791cc2eb372416bdbc88cada563e4aa4cd596493006950f64d46fc95b2",
     "crates/tenq-wasm/web/tenq-shader.js": "148cc84ab9fb138455adf22551cd31abcea1216710964c8136fed7482e096b8f",
-    "crates/tenq-wasm/web/tenq-webgpu.js": "9a3a340d4bf280a53b6804ff8d8c4002ebe8eab8fe1115ebfc593018f9a29e95",
+    "crates/tenq-wasm/web/tenq-webgpu.js": "c04d3a07746e40c1ff253f53a7b9ecb950618e42c943f48b0a81b028d174fe3b",
     "crates/tenq/Cargo.toml": "d8dbf1534551d8df03b05f5e320143de2c05fcf90c35296c66c4059043e9283f",
     "crates/tenq/LICENSE": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
     "crates/tenq/NOTICE": "9a7c7d7bc79f549c3565983fac79755b801995f26cd837d5d7ef4bbfec600a2e",
@@ -2106,6 +2106,6 @@
     }
   ],
   "revision_kind": "source_tree_sha256",
-  "source_tree_sha256": "e3785ae7a8b427cc76ed7b8fba7a92bb5e0d2ac225df69a9652dbf4cb4c5d5fa",
+  "source_tree_sha256": "735b1a015897d8ecb5be709bfbd78c5a8b77d492690267ee17601d54532061c1",
   "target": "wasm32-unknown-unknown"
 }
