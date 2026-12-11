@@ -2,7 +2,7 @@
     "format":  1,
     "package":  "tenrai-tenq-wasm",
     "version":  "0.1.0",
-    "revision":  "735b1a015897d8ecb5be709bfbd78c5a8b77d492690267ee17601d54532061c1",
+    "revision":  "b74f08a1a9bb8c700a36479d5744b3edc77db9c10b1eb8640ff926bb776b33da",
     "api_version":  1,
     "protocol_profile":  "tenrai-mining-v1",
     "assets":  {
@@ -12,7 +12,7 @@
                               },
                    "wasm":  {
                                 "file":  "tenrai_tenq_wasm_bg.wasm",
-                                "sha256":  "d4a9bccbdd8cf9a62aba0b8d7677f3a72ade9c197f223fdcfc89ec342c9b74d5"
+                                "sha256":  "aad3c842df66ec977f0e2e0434f64dbc00ee2a895c4d3dc5b00dde9d4e954fc8"
                             },
                    "threads_module":  {
                                           "file":  "tenrai_tenq_wasm_threads.js",
@@ -20,11 +20,11 @@
                                       },
                    "threads_wasm":  {
                                         "file":  "tenrai_tenq_wasm_threads_bg.wasm",
-                                        "sha256":  "814975e8530a264645b9b154488ff9ab1fd9d5d23ecf10f8828e94449f3544a6"
+                                        "sha256":  "898e17efba8307bcbe3cfbfe3366127ae95efccbc73f3ba320ce94ca5de13f4f"
                                     },
                    "webgpu":  {
                                   "file":  "tenq-webgpu.js",
-                                  "sha256":  "c04d3a07746e40c1ff253f53a7b9ecb950618e42c943f48b0a81b028d174fe3b"
+                                  "sha256":  "0755b96d216d4178de7233901576ac01792ce53e61c59712d7cc96f92eccf5a3"
                               },
                    "shader":  {
                                   "file":  "tenq-shader.js",

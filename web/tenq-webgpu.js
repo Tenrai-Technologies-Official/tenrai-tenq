@@ -1,4 +1,4 @@
-// TenQ on WebGPU, one shader per epoch. Check every find with Miner.check before sending it.
+// Compile one shader per epoch. Validate candidates with Miner.check before submission.
 import { FINAL_GROUP, RECORD, SCRATCH, shaderSource } from "./tenq-shader.js";
 
 const PARAMS_BYTES = 80;
@@ -11,7 +11,7 @@ const BUILD_BATCH = 131072;
 // Workgroup memory per attempt: scratchpad, seed and contributions; light mode adds the item.
 const FULL_SLOT_BYTES = 4 * (SCRATCH + 16 + 64);
 const LIGHT_SLOT_BYTES = FULL_SLOT_BYTES + 4 * (256 + 8 * 33);
-/** The most counters one search dispatch tries. */
+/** Maximum counters per dispatch. */
 export const MAX_ATTEMPTS = 1 << 20;
 
 const { STORAGE, UNIFORM, COPY_DST, COPY_SRC, MAP_READ } = globalThis.GPUBufferUsage ?? {};
@@ -65,13 +65,12 @@ export class TenqGpu {
     this.ready = false;
   }
 
-  /** The adapter's name, as far as the browser reports it. */
   get name() {
     const info = this.adapter.info ?? {};
     return [info.vendor, info.architecture, info.description].filter(Boolean).join(" ") || "WebGPU adapter";
   }
 
-  /** The most counters one search dispatch tries on this device. */
+  /** Dispatch limit for this adapter. */
   get maxAttempts() {
     return Math.min(MAX_ATTEMPTS, Math.floor(this.bindLimit / (RECORD * 4)));
   }
@@ -102,7 +101,7 @@ export class TenqGpu {
     return this.#buildStep(this.ahead);
   }
 
-  /** Switches to the tables built ahead and frees the old ones; false when they belong to another epoch. */
+  /** Switch to prefetched tables for this epoch and free the old ones. */
   async adoptAhead(miner, progress = () => {}, { light = false } = {}) {
     if (!holds(this.ahead, new Uint8Array(miner.epochSeed()), light)) {
       this.dropAhead();
@@ -118,7 +117,6 @@ export class TenqGpu {
     return true;
   }
 
-  /** Frees the tables built ahead. */
   dropAhead() {
     this.#release(this.ahead);
     this.ahead = null;
@@ -256,7 +254,7 @@ export class TenqGpu {
     dispatch(pass, Math.ceil((2 * count) / 64));
     pass.end();
     this.device.queue.submit([encoder.finish()]);
-    // One batch per submission, so the driver's watchdog never resets the GPU.
+    // Bound submission time to avoid GPU watchdog resets.
     await this.device.queue.onSubmittedWorkDone();
     tables.next += count;
     if (tables.next < tables.total) return true;
@@ -291,7 +289,7 @@ export class TenqGpu {
     tables.dataset = null;
   }
 
-  /** Room for the seeds and records of `count` attempts; it only grows. */
+  /** Grow the seed and result buffers when needed. */
   async #reserve(count) {
     if (count <= this.room) return;
     const room = Math.min(this.maxAttempts, Math.max(1024, 2 ** Math.ceil(Math.log2(count))));
