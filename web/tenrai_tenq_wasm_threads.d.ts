@@ -30,7 +30,7 @@ export class Miner {
     cshakePrefix(): Uint32Array;
     epochSeed(): Uint8Array;
     /**
-     * GPU job of `unit`: midstate (50 words), last block (34) and share target (8), little-endian.
+     * GPU job of `unit`: midstate (50 words), last block (34) and search target (8), little-endian.
      */
     jobWords(unit: number): Uint32Array;
     /**
@@ -73,7 +73,7 @@ export class Miner {
      */
     subscribed(result: string): void;
     /**
-     * The share target as 32 bytes; a value at or below it is a share.
+     * Search target for shares and blocks, in big-endian order.
      */
     target(): Uint8Array;
     /**

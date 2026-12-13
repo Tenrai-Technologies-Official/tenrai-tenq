@@ -205,7 +205,7 @@ export class Miner {
         return v1;
     }
     /**
-     * GPU job of `unit`: midstate (50 words), last block (34) and share target (8), little-endian.
+     * GPU job of `unit`: midstate (50 words), last block (34) and search target (8), little-endian.
      * @param {number} unit
      * @returns {Uint32Array}
      */
@@ -389,7 +389,7 @@ export class Miner {
         }
     }
     /**
-     * The share target as 32 bytes; a value at or below it is a share.
+     * Search target for shares and blocks, in big-endian order.
      * @returns {Uint8Array}
      */
     target() {

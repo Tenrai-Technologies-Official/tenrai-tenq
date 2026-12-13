@@ -2,33 +2,33 @@
     "format":  1,
     "package":  "tenrai-tenq-wasm",
     "version":  "0.1.0",
-    "revision":  "b74f08a1a9bb8c700a36479d5744b3edc77db9c10b1eb8640ff926bb776b33da",
+    "revision":  "4bc4667298dd115d06b54ae122bba1ac595aaa42c16d94826bd5c6854bd01f1a",
     "api_version":  1,
     "protocol_profile":  "tenrai-mining-v1",
     "assets":  {
                    "module":  {
                                   "file":  "tenrai_tenq_wasm.js",
-                                  "sha256":  "a5e15c7368486b8fe2b3232777e8d99d8080d273e41021494252b242b8709192"
+                                  "sha256":  "84c3e141f10749ebd75bd5a38025a95522855cb3d38f9df5d88156458854bf56"
                               },
                    "wasm":  {
                                 "file":  "tenrai_tenq_wasm_bg.wasm",
-                                "sha256":  "aad3c842df66ec977f0e2e0434f64dbc00ee2a895c4d3dc5b00dde9d4e954fc8"
+                                "sha256":  "e44c7dde6fc93fdbcb5ea62d94acf825df5881e5692500c9b6d74114c4b69a92"
                             },
                    "threads_module":  {
                                           "file":  "tenrai_tenq_wasm_threads.js",
-                                          "sha256":  "b4ca3ff674ae1b19dcdbb0d97c1a35720ed377d09f7116bbba34a6582461d02c"
+                                          "sha256":  "af9f13af9275d780c6199a7ff7633f00565311b3665e4fb2e7297e741d69f51d"
                                       },
                    "threads_wasm":  {
                                         "file":  "tenrai_tenq_wasm_threads_bg.wasm",
-                                        "sha256":  "898e17efba8307bcbe3cfbfe3366127ae95efccbc73f3ba320ce94ca5de13f4f"
+                                        "sha256":  "f4de2c0114d7e61898844f59eb734cb57d0fb4860c11bdf592bf25ac3f19621f"
                                     },
                    "webgpu":  {
                                   "file":  "tenq-webgpu.js",
-                                  "sha256":  "0755b96d216d4178de7233901576ac01792ce53e61c59712d7cc96f92eccf5a3"
+                                  "sha256":  "186f7eec750e8e53f03a20f52b77773a02cde595aea924cd5d6f69ad155131ca"
                               },
                    "shader":  {
                                   "file":  "tenq-shader.js",
-                                  "sha256":  "148cc84ab9fb138455adf22551cd31abcea1216710964c8136fed7482e096b8f"
+                                  "sha256":  "a0adf73506f5a2fed53b635644a68a71580a4aab990e8d3e6ab9f8e54a831988"
                               }
                }
 }
