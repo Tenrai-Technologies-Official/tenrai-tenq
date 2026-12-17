@@ -49,16 +49,16 @@
     "tools/tenq_tool.hpp": "37b8be3e7dc6acf81fece66fc8ee8ea19c02edd906e07b7bbf2c9c70e9a03098",
     "vectors/tenq_vectors.json": "d55b91fae154849164fbab6e26fa3439b8dd6c50ba7dd802322f71dc754d9207",
     "web/README.md": "e136172f607cf89321009cd6f6037b6e5f5b8f3cf13b2190e978d5721bbe081e",
-    "web/release.json": "f1602bd6f6cbf18526355fb62f62d5e481c6855a830e627f7cd2d9d0a24a8480",
+    "web/release.json": "0e0fe2caaa199c2ec5e663754732e2c25f40c2e3a777309a3329e21dabc82d8f",
     "web/tenq-shader.js": "a0adf73506f5a2fed53b635644a68a71580a4aab990e8d3e6ab9f8e54a831988",
-    "web/tenq-source-inputs.json": "515da75327688df6e19265a53901b62b3f5ef24a1a3c555e71cd5db028a4ed17",
+    "web/tenq-source-inputs.json": "05668c217ac7b6db15947dd3dbb44d42b1effcdb7ba82744c07e1b2b1c9f445f",
     "web/tenq-webgpu.js": "186f7eec750e8e53f03a20f52b77773a02cde595aea924cd5d6f69ad155131ca",
     "web/tenrai_tenq_wasm.d.ts": "3bbd9e2d5f0b383079c748ffc1def96fed53754f39f7739c95445068dedea9f3",
     "web/tenrai_tenq_wasm.js": "84c3e141f10749ebd75bd5a38025a95522855cb3d38f9df5d88156458854bf56",
-    "web/tenrai_tenq_wasm_bg.wasm": "e44c7dde6fc93fdbcb5ea62d94acf825df5881e5692500c9b6d74114c4b69a92",
+    "web/tenrai_tenq_wasm_bg.wasm": "33547146ff2c3b877b0beb1ae33fa37cc75c70d049992f3477c3d78f6468a140",
     "web/tenrai_tenq_wasm_bg.wasm.d.ts": "efff964c75decc4e8008f6922ed5f3a392530fcb1709738ebd31eae31dfce3b0",
     "web/tenrai_tenq_wasm_threads.d.ts": "9c3ef45fb878ad8be1f0bda82215d17c11b749ba24d9aad49d2bd11d52e1849b",
     "web/tenrai_tenq_wasm_threads.js": "af9f13af9275d780c6199a7ff7633f00565311b3665e4fb2e7297e741d69f51d",
-    "web/tenrai_tenq_wasm_threads_bg.wasm": "f4de2c0114d7e61898844f59eb734cb57d0fb4860c11bdf592bf25ac3f19621f"
+    "web/tenrai_tenq_wasm_threads_bg.wasm": "8cdeb49f264efd5c5493f647079f01817a206bfde998b8e10310625229fafe90"
   }
 }
